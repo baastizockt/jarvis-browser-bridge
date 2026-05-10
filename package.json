@@ -1,0 +1,12 @@
+{
+  "name": "jarvis-browser-bridge",
+  "version": "1.0.0",
+  "description": "VPS Bridge Server for JARVIS Browser Extension",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.14.0"
+  }
+}
