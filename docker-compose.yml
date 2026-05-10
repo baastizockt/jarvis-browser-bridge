@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  jarvis-bridge:
+    build: .
+    container_name: jarvis-browser-bridge
+    ports:
+      - "8765:8765"
+    environment:
+      - JARVIS_BRIDGE_PORT=8765
+      - JARVIS_AUTH_SECRET=${JARVIS_AUTH_SECRET}
+    restart: unless-stopped
+    volumes:
+      - bridge-data:/app/data
+
+volumes:
+  bridge-data:
